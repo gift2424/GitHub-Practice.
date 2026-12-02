@@ -1,2 +1,5 @@
 print("Hello, GitHub!")
-print("I am learning application deployment.")
+
+print("I am learning Git branches.")
+
+print("This is my first feature update.")
